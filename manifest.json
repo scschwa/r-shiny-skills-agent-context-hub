@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "locale": "en_US",
+  "platform": "4.3.1",
+  "metadata": {
+    "appmode": "shiny",
+    "primary_rfile": "app.R"
+  },
+  "packages": {
+    "shiny":     { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "bslib":     { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "shinyjs":   { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "dplyr":     { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "purrr":     { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "tibble":    { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "stringr":   { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "yaml":      { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "glue":      { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "jsonlite":  { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "zip":       { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "DT":        { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "uuid":      { "Source": "CRAN", "Repository": "https://cran.rstudio.com" },
+    "tools":     { "Source": "base" }
+  },
+  "files": {
+    "app.R":     { "checksum": "" },
+    "global.R":  { "checksum": "" },
+    "ui.R":      { "checksum": "" },
+    "server.R":  { "checksum": "" },
+    "R/":        { "checksum": "" },
+    "www/":      { "checksum": "" }
+  }
+}

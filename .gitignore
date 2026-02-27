@@ -1,0 +1,19 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data storage (RDS backend) — do not commit user data
+data/files/
+data/index.rds
+data/audit_log.rds
+
+# renv
+renv/library/
+renv/staging/
+renv/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
